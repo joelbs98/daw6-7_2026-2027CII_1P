@@ -25,7 +25,7 @@
     </header>
     <div class="nav-bg">
       <nav class="navegacion-principal contenedor">
-        <a href="index.html">Inicio</a>
+        <a href="index.html" class="prueba">Inicio</a>
         <a href="unidades.html">Unidades</a>
         <a href="#">Calificaciones</a
         ><!-- Simular el enlace -->
@@ -33,7 +33,9 @@
     </div>
     <section class="hero">
       <div class="contenido-hero">
-        <h2 class="titulo">Aprende Desarrollo Web en <span>UG</span></h2>
+        <h2 id="encabezado" class="titulo">
+          Aprende Desarrollo Web en <span>UG</span>
+        </h2>
         <p>
           Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc viverra
           mi ut fermentum dignissim. Proin.
@@ -180,6 +182,7 @@
               <div class="campo">
                 <label>Nombre</label>
                 <input
+                  id="nombre"
                   class="input-text"
                   type="text"
                   placeholder="Escribe tu nombre"
@@ -188,6 +191,7 @@
               <div class="campo">
                 <label>Correo</label>
                 <input
+                  id="email"
                   class="input-text"
                   type="email"
                   placeholder="Escribe tu correo"
@@ -196,6 +200,7 @@
               <div class="campo">
                 <label>Telefono</label>
                 <input
+                  id="telefono"
                   class="input-text"
                   type="tel"
                   placeholder="Escribe tu telefono"
@@ -204,6 +209,7 @@
               <div class="campo">
                 <label>Mensaje</label>
                 <textarea
+                  id="mensaje"
                   class="input-text"
                   placeholder="Escribe tu mensaje"
                 ></textarea>
@@ -219,5 +225,6 @@
     <footer class="footer">
       <p>Todos los derechos reservadors. Joel Barba Salazar</p>
     </footer>
+    <script src="js/scripts.js"></script>
   </body>
 </html>
